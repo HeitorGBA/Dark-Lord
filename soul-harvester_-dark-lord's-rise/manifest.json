@@ -1,0 +1,16 @@
+{
+  "name": "Soul Harvester: Dark Lord's Rise",
+  "short_name": "SoulHarvester",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f0f0f",
+  "theme_color": "#7f1d1d",
+  "orientation": "landscape",
+  "icons": [
+    {
+      "src": "./image_0.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}
